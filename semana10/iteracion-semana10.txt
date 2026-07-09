@@ -1,0 +1,16 @@
+ITERACIÓN 1 - SEMANA 10
+
+¿Qué 2 tareas del backlog harías primero?
+1. Registrar una incidencia (Prioridad 1)
+2. Recibir alertas en Telegram (Prioridad 2)
+
+¿Por qué son las más importantes?
+Porque son la base del sistema. Sin poder registrar incidencias, no hay datos. Sin alertas en Telegram, no hay notificaciones en tiempo real para los coordinadores. Estas dos funcionalidades son críticas para que el sistema sea útil.
+
+¿Qué significa para ti que una tarea esté "terminada"?
+
+DEFINICIÓN DE TERMINADO:
+1. Funciona correctamente sin errores
+2. Fue probada con datos reales y casos de prueba
+3. Quedó registrada y documentada en Git
+4. Cumple con los requisitos de seguridad (sin datos
